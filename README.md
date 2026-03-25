@@ -81,7 +81,16 @@ The portfolio is fully responsive and optimized for:
 
 - **GitHub**: [Varshar21-07](https://github.com/Varshar21-07)
 - **Current Portfolio**: [portfolio-varsha-r-421316.vercel.app](https://portfolio-varsha-r-421316.vercel.app/)
-- **LinkedIn**: [Connect with me](https://linkedin.com/in/varsha-r)
+- **LinkedIn**: [Connect with me](https://linkedin.com/in/varsha-r-2578a5312)
+
+## 🚀 How to Run Locally
+
+You can run this portfolio locally using any of the following methods:
+
+1. **Direct Opening**: Double-click `index.html` in the project folder.
+2. **VS Code Live Server**: Right-click `index.html` and select **Open with Live Server**.
+3. **Command Line**: Run `npx serve .` in the terminal.
+4. **Python**: Run `python3 -m http.server`.
 
 ## 🚀 Deployment
 
@@ -106,7 +115,7 @@ Feel free to reach out for collaborations, opportunities, or just to connect!
 
 - **Email**: varsha@example.com
 - **GitHub**: [@Varshar21-07](https://github.com/Varshar21-07)
-- **LinkedIn**: [Varsha R](https://linkedin.com/in/varsha-r)
+- **LinkedIn**: [Varsha R](https://linkedin.com/in/varsha-r-2578a5312)
 - **Twitter**: [@varshar21](https://twitter.com/varshar21)
 
 ## 📄 License
