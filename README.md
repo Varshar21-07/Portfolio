@@ -2,7 +2,7 @@
 
 A modern, responsive portfolio website showcasing my journey as a Full Stack Developer and Open Source Contributor.
 
-## 🌟 Features
+## Features
 
 - **Modern Design**: Clean, professional layout with smooth animations
 - **Responsive**: Fully responsive design that works on all devices
@@ -10,7 +10,7 @@ A modern, responsive portfolio website showcasing my journey as a Full Stack Dev
 - **Performance Optimized**: Fast loading with optimized assets
 - **SEO Friendly**: Proper meta tags and semantic HTML structure
 
-## 🚀 Highlights
+## Highlights
 
 ### Achievements
 - **Hacktoberfest 2025 Super Contributor**: Earned the prestigious badge by contributing to multiple open-source projects
@@ -25,7 +25,7 @@ A modern, responsive portfolio website showcasing my journey as a Full Stack Dev
 - **Tools**: Git, GitHub, VS Code, Vercel, Linux
 - **Problem Solving**: Data Structures, Algorithms, Competitive Programming
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 portfolio/
@@ -35,7 +35,7 @@ portfolio/
 └── README.md           # Project documentation
 ```
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **HTML5**: Semantic markup and structure
 - **CSS3**: Modern styling with Flexbox and Grid
@@ -43,14 +43,14 @@ portfolio/
 - **Font Awesome**: Icons and visual elements
 - **Google Fonts**: Inter font family for typography
 
-## 📱 Responsive Design
+## Responsive Design
 
 The portfolio is fully responsive and optimized for:
 - Desktop (1200px+)
 - Tablet (768px - 1199px)
 - Mobile (320px - 767px)
 
-## ✨ Key Sections
+## Key Sections
 
 1. **Hero Section**: Introduction with animated elements
 2. **About**: Personal background and highlights
@@ -60,7 +60,7 @@ The portfolio is fully responsive and optimized for:
 6. **Open Source**: Contributions and community involvement
 7. **Contact**: Multiple ways to get in touch
 
-## 🎨 Design Features
+## Design Features
 
 - **Gradient Backgrounds**: Modern gradient color schemes
 - **Smooth Animations**: CSS transitions and JavaScript animations
@@ -69,7 +69,7 @@ The portfolio is fully responsive and optimized for:
 - **Scroll Progress**: Visual progress indicator
 - **Theme Toggle**: Optional dark/light mode (future enhancement)
 
-## 📈 Performance Optimizations
+## Performance Optimizations
 
 - Optimized images and assets
 - Efficient CSS with minimal redundancy
@@ -77,13 +77,13 @@ The portfolio is fully responsive and optimized for:
 - Smooth scrolling and lazy loading
 - Mobile-first responsive design
 
-## 🔗 Links
+## Links
 
 - **GitHub**: [Varshar21-07](https://github.com/Varshar21-07)
 - **Current Portfolio**: [portfolio-varsha-r-421316.vercel.app](https://portfolio-varsha-r-421316.vercel.app/)
 - **LinkedIn**: [Connect with me](https://linkedin.com/in/varsha-r-2578a5312)
 
-## 🚀 How to Run Locally
+## How to Run Locally
 
 You can run this portfolio locally using any of the following methods:
 
@@ -92,7 +92,7 @@ You can run this portfolio locally using any of the following methods:
 3. **Command Line**: Run `npx serve .` in the terminal.
 4. **Python**: Run `python3 -m http.server`.
 
-## 🚀 Deployment
+## Deployment
 
 This portfolio can be easily deployed on:
 - **Vercel**: Recommended for automatic deployments
@@ -109,21 +109,11 @@ This portfolio can be easily deployed on:
 1. Drag and drop the project folder to Netlify
 2. Or connect GitHub repository for continuous deployment
 
-## 📞 Contact
+## Contact
 
 Feel free to reach out for collaborations, opportunities, or just to connect!
 
-- **Email**: varsha@example.com
+- **Email**: [varsha](varshar9483@gmail.com)
 - **GitHub**: [@Varshar21-07](https://github.com/Varshar21-07)
 - **LinkedIn**: [Varsha R](https://linkedin.com/in/varsha-r-2578a5312)
 - **Twitter**: [@varshar21](https://twitter.com/varshar21)
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-**Built with ❤️ and lots of ☕ by Varsha R**
-
-*Last updated: February 2025*
